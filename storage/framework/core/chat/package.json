@@ -48,10 +48,10 @@
     "prepublishOnly": "bun run build"
   },
   "devDependencies": {
-    "@stacksjs/cli": "workspace:*",
-    "@stacksjs/config": "workspace:*",
+    "@stacksjs/cli": "workspace:*0.75.852",
+    "@stacksjs/config": "workspace:*0.75.852",
     "better-dx": "^0.2.12",
-    "@stacksjs/error-handling": "workspace:*",
-    "@stacksjs/types": "workspace:*"
+    "@stacksjs/error-handling": "workspace:*0.75.852",
+    "@stacksjs/types": "workspace:*0.75.852"
   }
 }
